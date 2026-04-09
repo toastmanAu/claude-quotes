@@ -1,0 +1,13 @@
+{
+  "name": "claude-quotes",
+  "version": "0.1.0",
+  "description": "Turn memorable Claude quotes into shareable quote-card meme images. Pure Python + PIL, fully local, no API calls.",
+  "author": {
+    "name": "toastmanAu",
+    "url": "https://github.com/toastmanAu"
+  },
+  "homepage": "https://github.com/toastmanAu/claude-quotes",
+  "repository": "https://github.com/toastmanAu/claude-quotes",
+  "license": "MIT",
+  "keywords": ["meme", "quote", "image", "pillow", "local", "offline", "claude"]
+}
